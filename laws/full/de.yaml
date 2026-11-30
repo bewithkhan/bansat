@@ -33,9 +33,9 @@ laws:
   - name: Gesetz zur Umsetzung der Richtlinie (EU) 2023/2225 über Verbraucherkreditverträge und zur Regelung der Förderung klimaneutraler Mobilität
     citation: BGBl. 2026 I Nr. 139 (12 May 2026), Article 3 amends the BDSG
     official_url: https://www.recht.bund.de/bgbl/1/2026/139/VO.html
-    status: enacted
+    status: in-force
     in_force_from: "2026-11-20"
-    notes: From 20 November 2026 it replaces the BDSG's scoring rule (§ 31) with a new § 37a, and adds duties for credit databases and credit checks to § 30.
+    notes: Since 20 November 2026 it has replaced the BDSG's scoring rule (§ 31) with a new § 37a, and added duties for credit databases and credit checks to § 30.
   - name: Bill to amend the BDSG (Bundesrat initiative)
     citation: BT-Drucksache 21/7732 (26 August 2026)
     official_url: https://dserver.bundestag.de/btd/21/077/2107732.pdf
@@ -79,7 +79,7 @@ obligations:
       - https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
       - https://www.bundestag.de/resource/blob/959324/WD-10-019-23-pdf.pdf
   children:
-    summary: The GDPR's child rules apply, such as weighing children's interests with particular care and explaining things in plain language. Youth media protection law (the federal JuSchG and the states' JMStV) applies alongside. From 20 November 2026, scores under the new § 37a BDSG may not be made or used about minors.
+    summary: The GDPR's child rules apply, such as weighing children's interests with particular care and explaining things in plain language. Youth media protection law (the federal JuSchG and the states' JMStV) applies alongside. Since 20 November 2026, scores under the new § 37a BDSG may not be made or used about minors.
     source:
       - https://www.bundestag.de/resource/blob/959324/WD-10-019-23-pdf.pdf
       - https://www.recht.bund.de/bgbl/1/2026/139/VO.html
@@ -129,10 +129,10 @@ obligations:
       - https://www.datenschutzkonferenz-online.de/media/ah/20181017_ah_DSK_DSFA_Muss-Liste_Version_1.1_Deutsch.pdf
       - https://www.gesetze-im-internet.de/bdsg_2018/__38.html
   automated_decisions_ai:
-    summary: Art. 22 GDPR applies. § 37 BDSG allows some fully automated insurance decisions. From 20 November 2026, § 37a replaces § 31. Scores for contract or credit decisions must then use a scientifically recognised statistical method, not be reused, not concern minors and exclude special category, age, gender, name, social media, bank transaction and address data. Credit agencies may count only some unpaid debts. Decisions may be automated, but people can ask how a score was made and get a human decision. The KI-MIG makes the Bundesnetzagentur the main AI Act authority, with BaFin for finance.
+    summary: Art. 22 GDPR applies. § 37 BDSG allows some fully automated insurance decisions. Since 20 November 2026, § 37a has replaced § 31. Scores for contract or credit decisions must use a scientifically recognised statistical method, not be reused, not concern minors and exclude special category, age, gender, name, social media, bank transaction and address data. Credit agencies may count only some unpaid debts. Decisions may be automated, but people can ask how a score was made and get a human decision. The KI-MIG makes the Bundesnetzagentur the main AI Act authority, with BaFin for finance.
     source:
       - https://www.gesetze-im-internet.de/bdsg_2018/__37.html
-      - https://www.gesetze-im-internet.de/bdsg_2018/__31.html
+      - https://www.gesetze-im-internet.de/bdsg_2018/__37a.html
       - https://www.recht.bund.de/bgbl/1/2026/139/VO.html
       - https://www.gesetze-im-internet.de/ki-mig/BJNR0DF0B0026.html
   penalties:
@@ -147,6 +147,8 @@ checked:
   date: "2026-11-05"
   status: ai-checked
 history:
+  - date: "2026-11-30"
+    summary: The consumer credit law (BGBl. 2026 I Nr. 139) took effect on 20 November 2026, so its status is now in-force, and the scoring summaries now say § 37a BDSG applies, not that it will. The automated decisions field now cites § 37a, as § 31 has been repealed. Checked against gesetze-im-internet.de; prompted by Law Watch issue #67.
   - date: "2026-11-05"
     summary: First entry. Checked against official sources with AI assistance, then corrected after an independent AI-assisted review.
 watch:
