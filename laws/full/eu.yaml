@@ -44,6 +44,11 @@ laws:
     official_url: https://publications.europa.eu/resource/cellar/aeac54e6-dbdd-11f0-8da2-01aa75ed71a1.0001.03/DOC_1
     status: draft
     notes: Commission proposal of 16 December 2025 to simplify the medical devices and in vitro diagnostics regulations. It would also move both to Section B of AI Act Annex I, so the AI Act's high-risk requirements would no longer apply directly to AI in those devices, and the Commission could set AI rules under the medical devices regulations instead. On 5 November 2026 it was still awaiting a vote in Parliament's committee. It isn't law yet.
+  - name: Consumer law simplification (proposal)
+    citation: COM(2026) 1110 final, procedure 2026/0357(COD)
+    official_url: https://publications.europa.eu/resource/cellar/bf26f07a-de86-11f1-ba80-01aa75ed71a1.0001.03/DOC_1
+    status: draft
+    notes: Commission proposal of 11 November 2026 amending the Consumer Rights Directive and the ePrivacy Directive. It would add Art. 13(7) so that ePrivacy's rules on unsolicited marketing no longer cover traders contacting consumers, because those rules would move into the proposed Digital Fairness Act. It isn't law yet.
 regulators:
   - name: European Data Protection Board (EDPB), which issues EU-wide guidance and settles disputes between national authorities
     url: https://www.edpb.europa.eu/
@@ -88,10 +93,11 @@ obligations:
       - https://www.edpb.europa.eu/system/files/2024-10/edpb_guidelines_202302_technical_scope_art_53_eprivacydirective_v2_en_0.pdf
       - https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025PC0837
   marketing:
-    summary: Marketing emails and texts to individuals need prior consent, except for the soft opt-in (contact details obtained in a sale, your own similar products, and a free, easy opt-out when collected and in every message). Automated calls and faxes need consent, and for other calls each member state chooses opt-in or opt-out. Don't hide the sender's identity. Protection for business recipients is set nationally (ePrivacy Art. 13). People can object to direct marketing at any time, and you must then stop (GDPR Art. 21).
+    summary: Marketing emails and texts to individuals need prior consent, except for the soft opt-in (contact details obtained in a sale, your own similar products, and a free, easy opt-out when collected and in every message). Automated calls and faxes need consent, and for other calls each member state chooses opt-in or opt-out. Don't hide the sender's identity. Protection for business recipients is set nationally (ePrivacy Art. 13). People can object to direct marketing at any time, and you must then stop (GDPR Art. 21). A pending proposal would move consumer marketing rules to a Digital Fairness Act.
     source:
       - https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02002L0058-20091219
       - https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+      - https://publications.europa.eu/resource/cellar/bf26f07a-de86-11f1-ba80-01aa75ed71a1.0001.03/DOC_1
   breach_notice:
     summary: Report a personal data breach to the supervisory authority without undue delay and, where feasible, within 72 hours of becoming aware of it, unless it's unlikely to risk people's rights, and tell those affected without undue delay if the risk to them is high. Processors must tell the controller, and every breach must be documented. Public telecoms and internet providers also notify under ePrivacy Art. 4(3), within 24 hours of detection where feasible (Regulation 611/2013). The pending Digital Omnibus would limit GDPR reports to high-risk breaches, within 96 hours, via one reporting point.
     value: 72
@@ -154,6 +160,8 @@ checked:
   date: "2026-11-05"
   status: ai-checked
 history:
+  - date: "2026-12-07"
+    summary: Added the pending proposal COM(2026) 1110, which would add Art. 13(7) to the ePrivacy Directive so its unsolicited-marketing rules no longer apply to traders contacting consumers, with those rules moving into the proposed Digital Fairness Act. Law Watch's Cellar query listed it as proposing to amend the ePrivacy Directive. Noted it in the marketing summary. Checked against the proposal's text on publications.europa.eu.
   - date: "2026-11-05"
     summary: Added the pending proposal COM(2025) 1023, which would move the medical devices and in vitro diagnostics regulations to Section B of AI Act Annex I. Law Watch's Cellar query listed it as proposing to amend the AI Act. Checked against the proposal's text on publications.europa.eu and its procedure file, 2025/0404(COD).
   - date: "2026-11-05"
