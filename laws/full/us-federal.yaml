@@ -29,11 +29,11 @@ laws:
     in_force_from: "1992-12-20"
     notes: Rules for marketing calls and texts, enforced by the FCC, state attorneys general and private lawsuits.
   - name: HIPAA Privacy, Security and Breach Notification Rules
-    citation: Pub. L. 104-191, as amended by the HITECH Act; 45 CFR Parts 160 and 164
+    citation: Pub. L. 104-191, as amended by the HITECH Act; 45 CFR Parts 160 and 164, as amended at 91 FR 74848 (19 November 2026)
     official_url: https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations/index.html
     status: in-force
     in_force_from: "2003-04-14"
-    notes: Applies only to health plans, health care clearinghouses, providers that carry out standard electronic transactions, and their business associates. A proposal to tighten the Security Rule, issued in December 2024, is still pending.
+    notes: Applies only to health plans, health care clearinghouses, providers that carry out standard electronic transactions, and their business associates. A Privacy Rule amendment published on 19 November 2026 takes effect on 19 January 2027, with compliance due by 19 July 2027; it cuts the time to answer access requests to 15 days, changes access fees and requires posted fee schedules, and drops the signed notice acknowledgment. A proposal to tighten the Security Rule, issued in December 2024, is still pending.
   - name: Gramm-Leach-Bliley Act (GLBA), Title V
     citation: 15 U.S.C. 6801–6809; Regulation P (12 CFR Part 1016); FTC Safeguards Rule (16 CFR Part 314)
     official_url: https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap94-subchapI-sec6802.htm
@@ -189,6 +189,8 @@ checked:
   date: "2026-11-05"
   status: ai-checked
 history:
+  - date: "2026-12-07"
+    summary: "Laws: noted HHS's final rule amending the HIPAA Privacy Rule (91 FR 74848, 19 November 2026), effective 19 January 2027 with compliance by 19 July 2027, and its main changes to the right of access, fees and the notice of privacy practices."
   - date: "2026-11-05"
     summary: First entry. Checked against official sources with AI assistance, then corrected after an independent AI-assisted review.
 watch:
