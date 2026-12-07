@@ -31,10 +31,10 @@ laws:
     in_force_from: "1988-03-01"
     notes: Article 3(1)(o), in force since 1 April 2007, covers spam. Letters (u) to (w) cover telemarketing.
   - name: No AI-specific law yet (planned rules to ratify the Council of Europe AI Convention)
-    citation: Federal Council decision of 12 February 2025. A consultation draft, first due by the end of 2026, is now expected in spring 2027
+    citation: Federal Council decision of 12 February 2025. Fedlex lists a planned consultation on a preliminary draft Federal Act on AI systems and models, foreseen from May to August 2027
     official_url: https://www.bj.admin.ch/de/kuenstliche-intelligenz
     status: none
-    notes: The Federal Council chose targeted changes to existing laws, covering transparency, data protection, non-discrimination and supervision. On 23 September 2026 SECO's SME portal said the consultation draft would be prepared in spring 2027. No draft had been published by 5 November 2026.
+    notes: The Federal Council decided in February 2025 to ratify the Convention through changes to Swiss law. On 30 November 2026 Fedlex listed a planned consultation on a preliminary draft Federal Act on AI systems and models, with risk management and transparency duties and a supervision mechanism, also touching other laws such as the FADP. Fedlex foresees the consultation from May to August 2027. No draft has been published yet.
 regulators:
   - name: Federal Data Protection and Information Commissioner (FDPIC)
     url: https://www.edoeb.admin.ch/en
@@ -110,12 +110,13 @@ obligations:
       - https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/491/20250707/en/html/fedlex-data-admin-ch-eli-cc-2022-491-20250707-en-html.html#art_22
       - https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/491/20250707/en/html/fedlex-data-admin-ch-eli-cc-2022-491-20250707-en-html.html#art_23
   automated_decisions_ai:
-    summary: Tell people about decisions based solely on automated processing that have legal effects or a considerable adverse effect on them. On request, let them give their view and have a person review the decision, unless it's tied to a contract and their request is met, or they explicitly consented. The FDPIC says the FADP applies directly to AI. There's no AI-specific law yet. The Federal Council plans targeted changes to ratify the Council of Europe AI Convention. A consultation draft, first due by the end of 2026, is now expected in spring 2027.
+    summary: Tell people about decisions based solely on automated processing that have legal effects or a considerable adverse effect on them. On request, let them give their view and have a person review the decision, unless it's tied to a contract and their request is met, or they explicitly consented. The FDPIC says the FADP applies directly to AI. There's no AI law yet. To ratify the Council of Europe AI Convention, the Federal Council plans a Federal Act on AI systems and models with risk management, transparency and supervision rules. Fedlex foresees its consultation for May to August 2027.
     source:
       - https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/491/20250707/en/html/fedlex-data-admin-ch-eli-cc-2022-491-20250707-en-html.html#art_21
       - https://www.edoeb.admin.ch/en/ai-and-data-protection
       - https://www.bj.admin.ch/de/kuenstliche-intelligenz
       - https://www.kmu.admin.ch/de/bis-anfang-2027-soll-ein-vorentwurf-zur-ki-regulierung-ausgearbeitet-werden
+      - https://www.fedlex.admin.ch/eli/dl/proj/2026/110/cons_1/de
   penalties:
     summary: The FDPIC doesn't fine. It can order processing to change or stop and data to be deleted. Cantonal authorities can fine responsible individuals up to CHF 250,000 for wilful breaches of duties to inform and cooperate, the transfer and processor rules, minimum data security, professional secrecy and FDPIC rulings, mostly on complaint. A business is fined instead only for amounts up to CHF 50,000, when finding the person responsible would be disproportionate. Since 1 October 2025, wilfully ignoring a ruling of the Federal Office for Cybersecurity can be fined up to CHF 100,000.
     source:
@@ -131,6 +132,8 @@ checked:
   date: "2026-11-05"
   status: ai-checked
 history:
+  - date: "2026-12-07"
+    summary: Planned AI rules updated. On 30 November 2026 Fedlex listed a planned consultation on a preliminary draft Federal Act on AI systems and models, foreseen for May to August 2027, so the AI law item and automated_decisions_ai now describe a new Act rather than only targeted changes (watch issue 66).
   - date: "2026-11-05"
     summary: First entry. Checked against official sources with AI assistance, then corrected after an independent AI-assisted review.
 watch:
