@@ -132,7 +132,7 @@ obligations:
     summary: Art. 22 GDPR applies. § 37 BDSG allows some fully automated insurance decisions. Since 20 November 2026, § 37a has replaced § 31. Scores for contract or credit decisions must use a scientifically recognised method, not be reused, not concern minors and exclude special category, age, gender, name, social media, bank transaction and address data. People can ask how a score was made and get a human decision. The DSK says § 37a isn't a lawful basis, and credit checks may run only after a customer picks a payment method with credit risk. The KI-MIG names the AI Act authorities.
     source:
       - https://www.gesetze-im-internet.de/bdsg_2018/__37.html
-      - https://www.gesetze-im-internet.de/bdsg_2018/__31.html
+      - https://www.gesetze-im-internet.de/bdsg_2018/__37a.html
       - https://www.recht.bund.de/bgbl/1/2026/139/VO.html
       - https://www.datenschutzkonferenz-online.de/media/dskb/20261126_Beschluss_DSK_Anwendungsbereich-neuer-37a-BDSG-bei-Scoring-Sachverhalten.pdf
       - https://www.datenschutzkonferenz-online.de/media/dskb/20261126_Beschluss_DSK_Antizipierte-Zahlartensteuerung_Keine-Bonitaetspr%C3%BCfung-vor-Auswahl-der-Zahlart.pdf
@@ -150,7 +150,7 @@ checked:
   status: ai-checked
 history:
   - date: "2026-12-07"
-    summary: The consumer credit law that replaced BDSG § 31 with § 37a took effect on 20 November 2026, so its status is now in-force and the scoring text is in the present tense. Added two DSK decisions of 26 November 2026, that § 37a is only an exception to Art. 22 GDPR, not a lawful basis, and that credit checks may come only after a customer picks a payment method with a credit risk (watch issue 67).
+    summary: The consumer credit law that replaced BDSG § 31 with § 37a took effect on 20 November 2026, so its status is now in-force and the scoring text is in the present tense. Added two DSK decisions of 26 November 2026, that § 37a is only an exception to Art. 22 GDPR, not a lawful basis, and that credit checks may come only after a customer picks a payment method with a credit risk (watch issue 67). The automated decisions field now cites § 37a, as § 31 has been repealed.
   - date: "2026-11-05"
     summary: First entry. Checked against official sources with AI assistance, then corrected after an independent AI-assisted review.
 watch:
