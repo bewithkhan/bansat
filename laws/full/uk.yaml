@@ -42,12 +42,14 @@ obligations:
       - https://www.legislation.gov.uk/eur/2016/679/article/6
       - https://www.legislation.gov.uk/eur/2016/679/annex/1
   consent_age:
-    summary: When an online service offered directly to a child relies on consent, children can consent for themselves from 13. Below that, a parent must give or authorise consent.
+    summary: When an online service offered directly to a child relies on consent, children can consent for themselves from 13. Below that, a parent must give or authorise consent. Since 29 April 2026, the Secretary of State can make regulations raising this age to anywhere up to 16, for all services or only some, and requiring checks that people who consent are old enough. No such regulations had been made as of 7 December 2026, so 13 still applies.
     value: 13
     unit: years
     source:
       - https://www.legislation.gov.uk/ukpga/2018/12/section/9
       - https://www.legislation.gov.uk/eur/2016/679/article/8
+      - https://www.legislation.gov.uk/eur/2016/679/article/8ZA
+      - https://www.legislation.gov.uk/ukpga/2026/21/section/72
   children:
     summary: The Age Appropriate Design Code applies to online services likely to be used by under-18s, with high-privacy defaults and minimal data. Since 5 February 2026, such services must also take children's higher protection needs into account in data protection by design (Art. 25).
     source:
@@ -104,6 +106,8 @@ checked:
   date: "2026-11-05"
   status: ai-checked
 history:
+  - date: "2026-12-07"
+    summary: "consent_age: noted that the Children's Wellbeing and Schools Act 2026 (s. 72, in force 29 April 2026) added UK GDPR Art. 8(2A) and Art. 8ZA, letting the Secretary of State raise the digital consent age to up to 16 and require age verification by regulations. None made yet, so the value stays 13. From watch issue #21."
   - date: "2026-11-05"
     summary: First entry. Checked against official sources with AI assistance, then corrected after an independent AI-assisted review.
 watch:
