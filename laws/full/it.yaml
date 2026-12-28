@@ -10,7 +10,7 @@ laws:
     official_url: https://www.normattiva.it/eli/id/2003/07/29/003G0218/CONSOLIDATED
     status: in-force
     in_force_from: "2004-01-01"
-    notes: Italy's data protection law, read with the GDPR and adapted to it from 19 September 2018. Article 122 sets the cookie rules and article 130 the marketing rules. Last amended in February 2026.
+    notes: Italy's data protection law, read with the GDPR and adapted to it from 19 September 2018. Article 122 sets the cookie rules and article 130 the marketing rules. Last amended by Law 201/2026 (in force 24 November 2026), which adds article 144-ter. On request, news outlets that covered a criminal case must report the person's acquittal or the dropping of the case, and the Garante can order it.
   - name: Registro pubblico delle opposizioni regulation
     citation: Decreto del Presidente della Repubblica 27 gennaio 2022, n. 26
     official_url: https://www.gazzettaufficiale.it/eli/id/2022/03/29/22G00033/sg
@@ -123,6 +123,8 @@ checked:
   date: "2026-11-05"
   status: ai-checked
 history:
+  - date: "2026-12-07"
+    summary: Updated the Privacy Code note. Law 201/2026, in force 24 November 2026, amended the Code by adding article 144-ter on publicising acquittals in the media, so it was no longer last amended in February 2026. Found by Law Watch on Normattiva.
   - date: "2026-11-05"
     summary: First entry. Checked against official sources with AI assistance, then corrected after an independent AI-assisted review.
 watch:
