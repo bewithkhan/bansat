@@ -32,6 +32,11 @@ laws:
     official_url: https://www.parl.ca/LegisInfo/en/bill/45-1/c-36
     status: draft
     notes: Introduced on 15 June 2026 to replace Part 1 of PIPEDA, with fines and a new Digital Safety and Data Protection Commission. Only first reading had happened when checked. Its predecessor, Bill C-27, died in January 2025 along with its Artificial Intelligence and Data Act.
+  - name: Bill C-34 (Safe Social Media Act)
+    citation: Bill C-34, 45th Parliament, 1st Session
+    official_url: https://www.parl.ca/LegisInfo/en/bill/45-1/c-34
+    status: draft
+    notes: Government bill introduced on 10 June 2026 to enact a Digital Safety Act and a Digital Safety Commission for social media services and AI chatbots. Regulated social media services would have to keep under-16s off their services, and all regulated services would have to limit children's exposure to pornography, both through age verification or estimation with privacy safeguards. In House committee since 29 October 2026.
 regulators:
   - name: Office of the Privacy Commissioner of Canada (OPC)
     url: https://www.priv.gc.ca/en/
@@ -61,12 +66,16 @@ obligations:
       - https://www.priv.gc.ca/en/privacy-topics/collecting-personal-information/consent/gl_omc_201805/
       - https://www.priv.gc.ca/en/privacy-topics/privacy-for-businesses/protection-of-children-for-businesses/childrens-privacy-code/children-code-final-report-2026/
   children:
-    summary: The OPC's Children's Privacy Code (20 October 2026) is guidance on PIPEDA for online services directed at or likely to be used by under-18s. It expects the child's best interests to come first, opt-in for non-essential uses, location, profile visibility and third-party sharing off by default, no profiling for marketing or behavioural ads, and no deceptive design. The OPC takes comments until 20 January 2027. Its age assurance guidance is being finalised. Bill C-36 would list under-18s' information as an example of sensitive information (pending).
+    summary: The OPC's Children's Privacy Code (20 October 2026) is guidance on PIPEDA for online services directed at or likely to be used by under-18s. It expects the child's best interests first, non-essential uses, location and third-party sharing off by default, no behavioural ads and no deceptive design; comments close 20 January 2027. OPC age assurance guidance says to check ages only where a law or a child-specific harm calls for it, and never reuse the results. Bill C-36 would treat under-18s' data as sensitive, and Bill C-34 would keep under-16s off social media (both pending).
     source:
       - https://www.priv.gc.ca/en/privacy-topics/privacy-for-businesses/protection-of-children-for-businesses/childrens-privacy-code/children-code-final-report-2026/
       - https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261020/
       - https://www.priv.gc.ca/en/about-the-opc/what-we-do/consultations/completed-consultations/consultation-age/
       - https://www.parl.ca/DocumentViewer/en/45-1/bill/C-36/first-reading
+      - https://www.priv.gc.ca/en/privacy-topics/age-assurance/aa-gd-web/
+      - https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261201/
+      - https://www.parl.ca/LegisInfo/en/bill/45-1/c-34
+      - https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_sub_261207_c34/
   cookies:
     summary: No separate cookie law. Online tracking falls under PIPEDA consent. The OPC accepts opt-out consent for behavioural advertising only if the purposes are obvious, people learn of them at or before collection, the opt-out is easy, immediate and lasting, and the data is non-sensitive where practicable. Avoid tracking children, and don't use tracking people can't decline, such as fingerprinting. CASL treats cookies and scripts as consented to where a person's conduct shows it.
     source:
@@ -125,6 +134,8 @@ checked:
   date: "2026-11-05"
   status: ai-checked
 history:
+  - date: "2026-12-28"
+    summary: "Children: the OPC's age assurance guidance is published, not still being finalised (its 1 December 2026 statement on Bill S-209 names it), so the summary now gives its main points. Laws: added Bill C-34, the Safe Social Media Act (draft, in House committee), which would keep under-16s off regulated social media and require age checks. Sources: priv.gc.ca and parl.ca. Prompted by Law Watch issue #17."
   - date: "2026-11-05"
     summary: Added the data mobility amendments to PIPEDA (S.C. 2026, c. 3, ss. 389–390), enacted but not yet in force, found by Law Watch's first check of Justice Laws.
   - date: "2026-11-05"
