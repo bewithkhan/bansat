@@ -34,6 +34,12 @@ laws:
     status: in-force
     in_force_from: "2003-04-14"
     notes: Applies only to health plans, health care clearinghouses, providers that carry out standard electronic transactions, and their business associates. A proposal to tighten the Security Rule, issued in December 2024, is still pending.
+  - name: HIPAA Privacy Rule changes for coordinated care and individual engagement
+    citation: Final rule, 91 FR 74848 (19 November 2026), amending 45 CFR Parts 160 and 164
+    official_url: https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23429.htm
+    status: enacted
+    in_force_from: "2027-01-19"
+    notes: Takes effect on 19 January 2027, and covered entities must comply by 19 July 2027. Among other changes it cuts the time to answer a patient's request for their own records from 30 to 15 calendar days (one 30-day extension stays), sets when electronic copies must be free, and limits the right to have records sent to a third party to electronic copies held in an electronic health record.
   - name: Gramm-Leach-Bliley Act (GLBA), Title V
     citation: 15 U.S.C. 6801–6809; Regulation P (12 CFR Part 1016); FTC Safeguards Rule (16 CFR Part 314)
     official_url: https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap94-subchapI-sec6802.htm
@@ -189,6 +195,8 @@ checked:
   date: "2026-11-05"
   status: ai-checked
 history:
+  - date: "2026-11-30"
+    summary: Added HHS's final HIPAA Privacy Rule changes of 19 November 2026 (91 FR 74848), effective 19 January 2027 with compliance by 19 July 2027. Checked against the rule's text on govinfo.gov; prompted by Law Watch issue #60.
   - date: "2026-11-05"
     summary: First entry. Checked against official sources with AI assistance, then corrected after an independent AI-assisted review.
 watch:
