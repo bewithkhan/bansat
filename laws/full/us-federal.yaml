@@ -211,5 +211,5 @@ watch:
     language: en
   - url: https://www.justice.gov/nsd/data-security
     type: html
-    selector: 'article .field_body'
+    selector: '.field_body'
     language: en
