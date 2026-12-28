@@ -57,10 +57,11 @@ obligations:
       - https://www.govinfo.gov/content/pkg/USCOURTS-mdd-1_25-cv-00322/pdf/USCOURTS-mdd-1_25-cv-00322-0.pdf
       - https://www.govinfo.gov/content/pkg/USCOURTS-mdd-1_25-cv-00322/pdf/USCOURTS-mdd-1_25-cv-00322-2.pdf
   cookies:
-    summary: No cookie-consent rule. Controllers must disclose targeted advertising and sale prominently and offer a secure way to opt out. The law lists a clear opt-out link and, from 1 October 2025, an opt-out preference signal such as Global Privacy Control as ways to do this; it doesn't plainly say signals must be honoured, but recognising signals approved by other states counts as compliance. Geofences within 1,750 feet of mental health or reproductive health facilities, used to track or message people about their health, are banned.
+    summary: No cookie-consent rule. Disclose targeted advertising and sale prominently and offer a secure opt-out, such as a clear link or, from 1 October 2025, a signal like Global Privacy Control. The statute doesn't plainly say signals must be honoured (recognising signals other states approve counts as compliance), but in December 2026 the Attorney General said Maryland requires recognising them and joined a multistate sweep enforcing this. Health-tracking geofences within 1,750 feet of mental or reproductive health facilities are banned.
     source:
       - https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4707&enactments=false
       - https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-4704&enactments=false
+      - https://oag.maryland.gov/News/pages/Attorney-General-Brown,-Partners%E2%80%AFAnnounce-Privacy-Sweep-to-Enforce-Consumers%E2%80%99-Right-to-Opt-Out-of-the-Sale-of-Their-Persona.aspx
   marketing:
     summary: Under the Stop the Spam Calls Act, automated or prerecorded sales calls and texts need the recipient's prior express written consent. Sales calls are banned between 8 p.m. and 8 a.m. and limited to three a day on the same subject, and caller ID must not be hidden; recipients can sue for up to $500 or their actual damages. Commercial email must not use false origin details or misleading subject lines.
     source:
@@ -111,6 +112,8 @@ checked:
   date: "2026-11-05"
   status: ai-checked
 history:
+  - date: "2026-12-28"
+    summary: The cookies summary now notes that in December 2026 the Attorney General said Maryland requires businesses to recognise opt-out preference signals such as Global Privacy Control and joined a multistate sweep enforcing this (Attorney General news release of 10 December 2026, oag.maryland.gov). Prompted by Law Watch issue #52.
   - date: "2026-11-05"
     summary: First entry. Checked against official sources with AI assistance, then corrected after an independent AI-assisted review.
 watch:
