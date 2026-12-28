@@ -6,6 +6,8 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { test, expect, type Page } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
+import { Ajv2020 } from 'ajv/dist/2020.js';
+import addFormats from 'ajv-formats';
 
 const DIST = fileURLToPath(new URL('../dist', import.meta.url));
 const FIRST_PARTY = ['127.0.0.1', 'localhost'];
@@ -48,7 +50,7 @@ for (const path of PAGES) {
   });
 }
 
-for (const path of ['/bansat/', '/bansat/casebook/', '/bansat/framework/parts/07-security/', '/bansat/methods/', '/bansat/methods/scrum/', '/bansat/stacks/', '/bansat/stacks/supabase/', '/bansat/project/blueprint/', '/bansat/laws/', '/bansat/laws/uk/']) {
+for (const path of ['/bansat/', '/bansat/status/', '/bansat/casebook/', '/bansat/framework/parts/07-security/', '/bansat/methods/', '/bansat/methods/scrum/', '/bansat/stacks/', '/bansat/stacks/supabase/', '/bansat/project/blueprint/', '/bansat/laws/', '/bansat/laws/uk/']) {
   test(`axe finds no WCAG 2.2 AA violations: ${path}`, async ({ page }) => {
     await page.goto(path);
     const results = await new AxeBuilder({ page })
@@ -69,7 +71,7 @@ const focusStop = (page: Page) =>
     const visible = (s.outlineStyle !== 'none' && parseFloat(s.outlineWidth) > 0) || s.boxShadow !== 'none';
     return { visible, inMain: !!el.closest('main'), what: `${el.tagName} ${el.textContent?.trim().slice(0, 40) ?? ''}` };
   });
-for (const path of ['/bansat/', '/bansat/laws/', '/bansat/laws/uk/']) {
+for (const path of ['/bansat/', '/bansat/status/', '/bansat/laws/', '/bansat/laws/uk/']) {
   test(`keyboard only: skip link first, focus always visible, content reachable: ${path}`, async ({ page }) => {
     await page.goto(path);
     await page.keyboard.press('Tab');
@@ -191,3 +193,47 @@ test.describe('law tracker', () => {
   });
 });
 
+// SCR-11 and FR-24 (blueprint v3.2): the dashboard, and status.json that carries the same figures.
+test.describe('dashboard', () => {
+  type Status = {
+    registry: { entries: number; urls: number };
+    freshness: { full: { entries: number; fresh: number; stale: number }; basic: { entries: number; fresh: number; stale: number } };
+    watch: { sources_watched: number };
+    queue: { available: boolean };
+  };
+  const status = (): Status => JSON.parse(readFileSync(join(DIST, 'status.json'), 'utf8')) as Status;
+
+  test('status.json matches its schema and the registry', () => {
+    const schema = JSON.parse(readFileSync(fileURLToPath(new URL('../status.schema.json', import.meta.url)), 'utf8')) as object;
+    const ajv = new Ajv2020({ allErrors: true });
+    addFormats.default(ajv);
+    const validate = ajv.compile(schema);
+    expect(validate(status()), JSON.stringify(validate.errors)).toBe(true);
+    expect(status().registry.entries).toBe(ENTRY_COUNT);
+    for (const tier of ['full', 'basic'] as const) {
+      expect(status().freshness[tier].entries).toBe(lawFiles(tier).length);
+      expect(status().freshness[tier].fresh + status().freshness[tier].stale).toBe(status().freshness[tier].entries);
+    }
+  });
+
+  test('the page shows the same figures as status.json, and says when a block has no data', async ({ page }) => {
+    const s = status();
+    await page.goto('/bansat/status/');
+    const stats = page.locator('.bansat-stats dd');
+    await expect(stats.nth(0)).toHaveText(s.registry.entries.toLocaleString('en-GB'));
+    await expect(stats.nth(1)).toHaveText(s.registry.urls.toLocaleString('en-GB'));
+    await expect(stats.nth(2)).toHaveText(s.watch.sources_watched.toLocaleString('en-GB'));
+    for (const [id, tier] of [['fresh-full', s.freshness.full], ['fresh-basi', s.freshness.basic]] as const) {
+      await expect(page.locator(`#${id}`)).toHaveAttribute('value', String(tier.fresh));
+      await expect(page.locator(`label[for="${id}"]`)).toContainText(`${tier.fresh} of ${tier.entries} fresh`);
+    }
+    if (s.queue.available) await expect(page.getByText('Updates proposed, waiting for review').first()).toBeVisible();
+    else await expect(page.getByText(/API didn.t answer/).first()).toBeVisible();
+    await expect(page.getByRole('link', { name: 'status.json' })).toHaveAttribute('href', '/bansat/status.json');
+  });
+
+  test('the home page and the sidebar link to it', async ({ page }) => {
+    await page.goto('/bansat/');
+    await expect(page.locator('a[href="/bansat/status/"]').first()).toBeVisible();
+  });
+});

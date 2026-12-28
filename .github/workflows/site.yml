@@ -17,6 +17,12 @@ on:
       - '.github/workflows/site.yml'
   push:
     branches: [main]
+  # The dashboard's figures come from the build, so rebuild after each Law Watch run and once a day (NFR-FRESH-03).
+  workflow_run:
+    workflows: ['Law Watch']
+    types: [completed]
+  schedule:
+    - cron: '41 5 * * *'
   workflow_dispatch:
 
 permissions:
@@ -31,6 +37,12 @@ jobs:
     name: Build and test the site
     runs-on: ubuntu-24.04 # pinned: the browser install needs Ubuntu packages, and it failed on the newer image
     timeout-minutes: 15
+    # Read-only: the dashboard reads the open issues, pull requests and the last Law Watch run.
+    permissions:
+      contents: read
+      issues: read
+      pull-requests: read
+      actions: read
     defaults:
       run:
         working-directory: site
@@ -49,6 +61,8 @@ jobs:
         run: npx playwright install chromium
       - name: Build the pages from the repo
         run: npm run build
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - name: No cookies, no third-party requests, no broken links, no axe violations, search works
         run: npm test
       - name: Performance budgets (NFR-PERF-01), with Lighthouse's mobile profile

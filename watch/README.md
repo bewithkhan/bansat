@@ -8,7 +8,8 @@ change:
    an issue for that jurisdiction, labelled `law-watch` and `law:<id>`, listing the new items. If that issue is
    already open, it comments on it instead. Sources that fail to load go in one `[watch] Source failing` issue,
    labelled `law-watch-failing`, so a failure is never silent; that issue closes itself once every source loads.
-2. **The verify task**: a weekly Claude task that follows [`verify-prompt.md`](verify-prompt.md). It works through
+2. **The verify task**: a weekly task, run by an AI agent, that follows [`verify-prompt.md`](verify-prompt.md) and
+   the brief in [`docs/runbook/weekly-verify.md`](../docs/runbook/weekly-verify.md). It works through
    the open watch issues, checks each possible change against the official sources, and prepares a pull request for
    any field that needs to change, or comments and labels the issue `no-change`.
 

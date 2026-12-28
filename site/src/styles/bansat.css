@@ -156,3 +156,43 @@ button[data-open-modal] kbd {
   content-visibility: auto;
   contain-intrinsic-size: auto 320px;
 }
+
+/* The dashboard (SCR-11): headline figures and the freshness meters. */
+.bansat-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  gap: 1rem;
+  margin-block: 1.5rem;
+}
+.sl-markdown-content .bansat-stats > div {
+  display: flex;
+  flex-direction: column-reverse;
+  margin: 0;
+  padding: 1rem;
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: 0.5rem;
+}
+.sl-markdown-content .bansat-stats dt {
+  margin: 0;
+  color: var(--sl-color-gray-2);
+  font-size: var(--sl-text-sm);
+}
+.sl-markdown-content .bansat-stats dd {
+  margin: 0;
+  font-family: var(--bansat-heading-font);
+  font-size: var(--sl-text-3xl);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--sl-color-white);
+}
+.bansat-meter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+.bansat-meter progress {
+  flex: 1 1 12rem;
+  height: 0.75rem;
+  accent-color: var(--sl-color-accent);
+}
