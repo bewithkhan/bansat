@@ -21,7 +21,7 @@ laws:
     official_url: https://www.in.gov.br/web/dou/-/decreto-n-12.975-de-20-de-maio-de-2026-706914947
     status: in-force
     in_force_from: "2026-07-20"
-    notes: Internet application providers, especially platforms hosting user content, need a legal representative in Brazil, reporting channels and transparency reports, and must act against fraud and serious crimes online. The ANPD enforces it.
+    notes: Internet application providers, especially platforms hosting user content, need a legal representative in Brazil, reporting channels and transparency reports, and must act against fraud and serious crimes online. The ANPD enforces it. Until it issues specific rules, the ANPD expects platforms hosting third-party content, AI-based ones included, with more than 5 million monthly active users in Brazil to publish an annual transparency report by 1 March, the first by 1 March 2027 (Despacho Decisório CD/ANPD 226/2026).
   - name: Decree on protecting women online
     citation: Decreto nº 12.976, de 20 de maio de 2026
     official_url: https://www.in.gov.br/web/dou/-/decreto-n-12.976-de-20-de-maio-de-2026-706921216
@@ -33,12 +33,12 @@ laws:
     official_url: https://legis.senado.leg.br/norma/41465823/publicacao/41471709
     status: in-force
     in_force_from: "2026-03-17"
-    notes: Covers digital products and services aimed at, or likely to be used by, children and adolescents. Lei 15.352/2026 (Art. 19) set its start date. The ANPD supervises it, and Decreto 12.880/2026 regulates it.
+    notes: Covers digital products and services aimed at, or likely to be used by, children and adolescents. Lei 15.352/2026 (Art. 19) set its start date. The ANPD supervises it, and Decreto 12.880/2026 regulates it. Providers with more than one million registered users under 18 publish half-yearly transparency reports, due 1 September and 1 March (Despacho Decisório CD/ANPD 226/2026).
   - name: Artificial Intelligence Bill
     citation: PL 2338/2023
     official_url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262
     status: draft
-    notes: Passed by the Senate and sent to the Chamber of Deputies in March 2025. On 27 October 2026 it was still waiting for the rapporteur's opinion in a Chamber special committee. Not law.
+    notes: Passed by the Senate and sent to the Chamber of Deputies in March 2025. On 16 December 2026 the Chamber approved urgency, taking it straight to the plenary, where the rapporteur filed preliminary opinions. It was on the plenary agenda until 21 December 2026 but wasn't voted. Not law.
 regulators:
   - name: Agência Nacional de Proteção de Dados (ANPD), formerly the Autoridade Nacional, a regulatory agency since MP 1.317/2025 took effect on 18 September 2025
     url: https://www.gov.br/anpd/pt-br
@@ -62,10 +62,12 @@ obligations:
       - https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
       - https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/copy_of_guia_legitimo_interesse.pdf/@@display-file/file
   children:
-    summary: Since 17 March 2026 the ECA Digital applies to digital services aimed at, or likely to be used by, under-18s. It requires the most protective settings by default, reliable age checks (not self-declaration) for age-restricted content, and parental supervision tools. Social networks must link the accounts of users up to 16 to a guardian's account. Profiling to target ads at children and adolescents is banned, as are loot boxes in their games. The ANPD began monitoring in 2025, app stores and operating systems first; its plan widens this from August 2026, with enforcement from January 2027.
+    summary: Since 17 March 2026 the ECA Digital applies to digital services aimed at, or likely to be used by, under-18s. It requires the most protective settings by default, reliable age checks (not self-declaration) for age-restricted content, and parental supervision tools. Social networks must link the accounts of users up to 16 to a guardian's account. Ad profiling of minors and loot boxes are banned. Under the ANPD's December 2026 age assurance guide, app stores and operating systems pass services an age signal; providers have until 17 March 2027 to adapt, and enforcement starts 18 March 2027.
     source:
       - https://legis.senado.leg.br/norma/41465823/publicacao/41471709
       - https://www.gov.br/anpd/pt-br/assuntos/eca-digital
+      - https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem-a-implantacao-dessas-solucoes
+      - https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-mecanismos-de-afericao-de-idade.pdf/@@display-file/file
   cookies:
     summary: There is no cookie-specific law; the LGPD applies when cookies collect personal data. ANPD guidance says legitimate interest can suit strictly necessary cookies and, in some cases, aggregated audience measurement, while advertising cookies, especially third-party ones, generally call for consent. Banners should offer a reject-all button on the first layer, keep consent-based cookies off by default and avoid pre-ticked boxes. The Marco Civil also requires express consent, set apart from other terms, to collect personal data.
     source:
@@ -120,15 +122,18 @@ obligations:
       - https://www.gov.br/anpd/pt-br/assuntos/marco-civil-da-internet
       - https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262
   penalties:
-    summary: The ANPD can issue warnings, fines of up to 2% of the company's or group's revenue in Brazil in its last financial year, net of taxes, capped at R$50 million per infraction, daily fines, publication of the infraction, blocking or deletion of the data, and suspension or a ban on processing. Under the ECA Digital, fines reach 10% of the group's Brazilian revenue, capped at R$50 million per infraction. People can also sue for damages. The ANPD is updating its sanctions rules in 2026.
+    summary: The ANPD can issue warnings, fines of up to 2% of the company's or group's revenue in Brazil in its last financial year, net of taxes, capped at R$50 million per infraction, daily fines, publication of the infraction, blocking or deletion of the data, and suspension or a ban on processing. Under the ECA Digital, fines reach 10% of the group's Brazilian revenue, capped at R$50 million per infraction. People can also sue for damages. The ANPD is updating its enforcement and sanctions rules; finishing them is part of its 2027–2028 regulatory agenda (Resolução CD/ANPD 37/2026).
     source:
       - https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html
       - https://legis.senado.leg.br/norma/41465823/publicacao/41471709
       - https://www.gov.br/anpd/pt-br/assuntos/eca-digital
+      - https://www.gov.br/anpd/pt-br/assuntos/noticias/ia-e-ambiente-digital-seguro-estao-entre-as-prioridades-da-agenda-regulatoria-da-anpd-para-2027-2028
 checked:
   date: "2026-11-05"
   status: ai-checked
 history:
+  - date: "2026-12-28"
+    summary: "Children: the ANPD's December 2026 age assurance guide and new schedule give providers until 17 March 2027 to adapt, with enforcement from 18 March 2027, not January 2027. Penalties: finishing the sanctions rules moved to the 2027–2028 regulatory agenda (Resolução CD/ANPD 37/2026). Laws: the AI bill got urgency and went to the Chamber plenary on 16 December 2026; added the ANPD's transparency report thresholds and dates (Despacho Decisório CD/ANPD 226/2026) to the Decreto 12.975 and ECA Digital notes. Sources: gov.br/anpd and camara.leg.br. Prompted by Law Watch issue #15."
   - date: "2026-11-05"
     summary: First entry. Checked against official sources with AI assistance, then corrected after an independent AI-assisted review.
 watch:
