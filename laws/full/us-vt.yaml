@@ -65,7 +65,7 @@ obligations:
       - https://legislature.vermont.gov/statutes/section/09/063/02464b
       - https://legislature.vermont.gov/statutes/section/09/063/02464e
   breach_notice:
-    summary: Tell affected consumers within 45 days of discovering a breach of personal information or login credentials, and within 14 business days send the Attorney General (or, for firms it regulates, the Department of Financial Regulation) a preliminary notice. Tell the credit reporting agencies if over 1,000 consumers are notified. HIPAA-covered collectors may follow HIPAA for health data; from 2027 they must also certify that to the Attorney General. From 2027, data brokers face the same deadlines for brokered data and report breaches when they register.
+    summary: Tell affected consumers within 45 days of discovering a breach of personal information or login credentials. Within 14 business days, or on telling consumers if sooner, send the Attorney General (or, for firms it regulates, the Department of Financial Regulation) a preliminary notice. Tell the nationwide credit reporting agencies if over 1,000 consumers are notified. HIPAA-covered collectors may follow HIPAA for health data; from 2027 they must also certify that to the Attorney General. From 2027, data brokers face the same deadlines for brokered data and report breaches when they register.
     value: 45
     unit: days
     source:
