@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { chromium } from '@playwright/test';
 import { MODULES } from '../../scripts/modules.ts';
 import { writeTracker } from './laws.mjs';
+import { writeStatus } from './status.mjs';
 
 const SITE = fileURLToPath(new URL('..', import.meta.url));
 const REPO = join(SITE, '..');
@@ -239,6 +240,9 @@ try {
     }
   }
   const tracker = await writeTracker({ repo: REPO, docs: DOCS, site: SITE, base: BASE, transform });
+  // SCR-11: the dashboard and status.json (blueprint v3.2).
+  const status = await writeStatus({ repo: REPO, docs: DOCS, site: SITE, base: BASE });
+  console.log(`Dashboard: ${status.registry.entries} entries, ${status.freshness.full.stale} full entries stale, review queue ${status.queue.available ? 'read from GitHub' : 'not available'}.`);
   console.log(`Generated ${pages.length + project.length} pages and ${diagramCount} diagrams, ${stacks.length} stack profiles, and the law tracker: ${tracker.count} jurisdictions, ${tracker.changes} changes.`);
 } finally {
   await browser?.close();

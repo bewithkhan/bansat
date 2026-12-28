@@ -25,7 +25,7 @@ export default defineConfig({
         { label: 'Appendices', items: [{ autogenerate: { directory: 'framework/appendices' } }, { slug: 'casebook' }] },
         { label: 'Delivery methods', items: [{ autogenerate: { directory: 'methods' } }] },
         { label: 'Stack profiles', items: [{ autogenerate: { directory: 'stacks' } }] },
-        { label: 'Law tracker', items: [{ slug: 'laws' }, { slug: 'laws/changes' }, { slug: 'laws/about' }] },
+        { label: 'Law tracker', items: [{ slug: 'status' }, { slug: 'laws' }, { slug: 'laws/changes' }, { slug: 'laws/about' }] },
         { label: 'Project', items: [{ autogenerate: { directory: 'project' } }] },
       ],
       head: [{ tag: 'script', attrs: { src: '/bansat/bansat-fresh.js', defer: true } }],

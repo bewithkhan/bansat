@@ -1,0 +1,333 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bewithkhan.github.io/bansat/status.schema.json",
+  "title": "Bansat registry status, version 1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "generated_at",
+    "registry",
+    "freshness",
+    "changes",
+    "watch",
+    "queue",
+    "upcoming",
+    "overdue",
+    "coverage"
+  ],
+  "$defs": {
+    "date": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "tier": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entries",
+        "fresh",
+        "stale",
+        "window_days",
+        "oldest_checked"
+      ],
+      "properties": {
+        "entries": {
+          "$ref": "#/$defs/count"
+        },
+        "fresh": {
+          "$ref": "#/$defs/count"
+        },
+        "stale": {
+          "$ref": "#/$defs/count"
+        },
+        "window_days": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "oldest_checked": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "law": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "law",
+        "status",
+        "date"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "law": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "date": {
+          "$ref": "#/$defs/date"
+        }
+      }
+    }
+  },
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "registry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entries",
+        "full",
+        "basic",
+        "urls"
+      ],
+      "properties": {
+        "entries": {
+          "$ref": "#/$defs/count"
+        },
+        "full": {
+          "$ref": "#/$defs/count"
+        },
+        "basic": {
+          "$ref": "#/$defs/count"
+        },
+        "urls": {
+          "$ref": "#/$defs/count"
+        }
+      }
+    },
+    "freshness": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "full",
+        "basic"
+      ],
+      "properties": {
+        "full": {
+          "$ref": "#/$defs/tier"
+        },
+        "basic": {
+          "$ref": "#/$defs/tier"
+        }
+      }
+    },
+    "changes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entries_changed_last_30_days",
+        "latest"
+      ],
+      "properties": {
+        "entries_changed_last_30_days": {
+          "$ref": "#/$defs/count"
+        },
+        "latest": {
+          "type": "array",
+          "maxItems": 10,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "name",
+              "date",
+              "summary"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "date": {
+                "$ref": "#/$defs/date"
+              },
+              "summary": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "watch": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sources_watched",
+        "entries_watched",
+        "last_run",
+        "sources_failing",
+        "entries_failing"
+      ],
+      "properties": {
+        "sources_watched": {
+          "$ref": "#/$defs/count"
+        },
+        "entries_watched": {
+          "$ref": "#/$defs/count"
+        },
+        "last_run": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "date",
+                "result"
+              ],
+              "properties": {
+                "date": {
+                  "$ref": "#/$defs/date"
+                },
+                "result": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "sources_failing": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/count"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "entries_failing": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "queue": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "available"
+          ],
+          "properties": {
+            "available": {
+              "const": false
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "available",
+            "open_pull_requests",
+            "open_watch_issues",
+            "oldest_watch_issue",
+            "updates_not_proposed"
+          ],
+          "properties": {
+            "available": {
+              "const": true
+            },
+            "open_pull_requests": {
+              "$ref": "#/$defs/count"
+            },
+            "open_watch_issues": {
+              "$ref": "#/$defs/count"
+            },
+            "oldest_watch_issue": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/date"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "updates_not_proposed": {
+              "$ref": "#/$defs/count"
+            }
+          }
+        }
+      ]
+    },
+    "upcoming": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/law"
+      }
+    },
+    "overdue": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/law"
+      }
+    },
+    "coverage": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "full",
+          "basic"
+        ],
+        "properties": {
+          "full": {
+            "$ref": "#/$defs/count"
+          },
+          "basic": {
+            "$ref": "#/$defs/count"
+          }
+        }
+      }
+    }
+  }
+}
