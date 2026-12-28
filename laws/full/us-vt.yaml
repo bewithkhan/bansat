@@ -65,11 +65,12 @@ obligations:
       - https://legislature.vermont.gov/statutes/section/09/063/02464b
       - https://legislature.vermont.gov/statutes/section/09/063/02464e
   breach_notice:
-    summary: Tell affected consumers within 45 days of discovering a breach of personal information or login credentials. Within 14 business days of discovery (or when consumers are told, if sooner), send the Attorney General, or the Department of Financial Regulation for firms it regulates, a preliminary notice. Tell the nationwide credit reporting agencies if more than 1,000 consumers are notified. A HIPAA-covered collector whose breach involves only health data complies by following HIPAA's breach rule; from 2027 it must also send that preliminary notice with a certification of HIPAA compliance.
+    summary: Tell affected consumers within 45 days of discovering a breach of personal information or login credentials, and within 14 business days send the Attorney General (or, for firms it regulates, the Department of Financial Regulation) a preliminary notice. Tell the credit reporting agencies if over 1,000 consumers are notified. HIPAA-covered collectors may follow HIPAA for health data; from 2027 they must also certify that to the Attorney General. From 2027, data brokers face the same deadlines for brokered data and report breaches when they register.
     value: 45
     unit: days
     source:
       - https://legislature.vermont.gov/statutes/section/09/062/02435
+      - https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT138/ACT138%20As%20Enacted.pdf
   registration_or_fees:
     summary: Data brokers must register with the Secretary of State. Until the end of 2026 that's by 31 January each year, with a $100 fee. From 1 January 2027, they must register within 30 days of becoming a data broker and every 1 July, pay $900, keep a $20,000 bond and disclose more, such as sales to foreign actors or AI developers.
     source:
@@ -100,6 +101,8 @@ checked:
   date: "2026-11-05"
   status: ai-checked
 history:
+  - date: "2026-12-28"
+    summary: breach_notice now also covers the data broker breach notice rule (9 V.S.A. § 2436) and the duty to report breaches at registration (§ 2446), both as amended by 2025, No. 138 (Adj. Sess.) with effect from 1 January 2027, from the Act as enacted on legislature.vermont.gov. Prompted by Law Watch issue #65 (Attorney General guidance on the data broker rules that take effect on 1 January 2027).
   - date: "2026-11-05"
     summary: First entry. Checked against official sources with AI assistance, then corrected after an independent AI-assisted review.
 watch:
