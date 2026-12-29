@@ -34,6 +34,12 @@ laws:
     status: in-force
     in_force_from: "2026-07-27"
     notes: Amends the AI Act. Delays high-risk rules to 2 December 2027 (Annex III uses such as hiring, credit and education) and 2 August 2028 (AI in Annex I products), bans AI that makes non-consensual intimate content or child sexual abuse material from 2 December 2026, and softens the AI literacy duty.
+  - name: AI regulatory sandboxes implementing regulation
+    citation: Commission Implementing Regulation (EU) 2026/2487
+    official_url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2487
+    status: in-force
+    in_force_from: "2026-12-01"
+    notes: Common rules for setting up, running and supervising AI regulatory sandboxes under the AI Act, where providers can develop and test systems under supervision before market placement. Member states must have at least one national sandbox by 2 August 2027; participation is generally free for SMEs and start-ups unless exceptional costs arise, and taking part is not a market authorisation or a guarantee of AI Act compliance. The in-force date is worked out from publication in the Official Journal on 11 November 2026, with entry into force on the twentieth day following publication.
   - name: Digital Omnibus (proposal)
     citation: COM(2025) 837 final, procedure 2025/0360(COD)
     official_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025PC0837
@@ -54,6 +60,11 @@ laws:
     official_url: https://publications.europa.eu/resource/cellar/aeac54e6-dbdd-11f0-8da2-01aa75ed71a1.0001.03/DOC_1
     status: draft
     notes: Commission proposal of 16 December 2025 to simplify the medical devices and in vitro diagnostics regulations. It would also move both to Section B of AI Act Annex I, so the AI Act's high-risk requirements would no longer apply directly to AI in those devices, and the Commission could set AI rules under the medical devices regulations instead. On 5 November 2026 it was still awaiting a vote in Parliament's committee. It isn't law yet.
+  - name: European Product Act (proposal)
+    citation: COM(2026) 1184 final, procedure 2026/0390(COD)
+    official_url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC1184
+    status: draft
+    notes: Commission proposal of 10 December 2026 for a horizontal product compliance, accreditation and market surveillance regulation. It would also amend the AI Act, for example by bringing AI systems and general-purpose AI models under the new product framework, requiring a digital product passport for high-risk AI systems, recasting authorised representative, importer and distributor duties, and allowing Commission fines on general-purpose AI model providers' authorised representatives. It isn't law yet.
 regulators:
   - name: European Data Protection Board (EDPB), which issues EU-wide guidance and settles disputes between national authorities
     url: https://www.edpb.europa.eu/
@@ -128,7 +139,7 @@ obligations:
       - https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
       - https://commission.europa.eu/law/law-topic/data-protection/rules-business-and-organisations/obligations/data-protection-officers/does-my-companyorganisation-need-have-data-protection-officer-dpo_en
   transfers:
-    summary: Personal data can leave the EEA only under an adequacy decision, appropriate safeguards such as the 2021 standard contractual clauses (with a documented check of the destination's laws) or binding corporate rules, or a listed exception (Art. 44–49). Recent adequacy decisions cover the European Patent Organisation (July 2025), the UK (renewed December 2025) and Brazil (January 2026). US organisations in the EU–US Data Privacy Framework are covered. The General Court upheld it in Latombe (T-553/23, 3 September 2025), and the appeal (C-703/25 P) was still pending on 5 November 2026.
+    summary: Personal data can leave the EEA only under an adequacy decision, safeguards such as the 2021 SCCs (with a documented check of the destination's laws) or binding corporate rules, or a listed exception (Art. 44–49). Adequacy decisions cover the European Patent Organisation, the UK and Brazil. US organisations in the EU–US Data Privacy Framework are covered. Since November 2026, onward transfers of data received under the EU SCCs may use Council of Europe Convention 108+ or Ibero-American model clauses where a matching module exists and Commission conditions are met (EDPB Statement 3/2026).
     source:
       - https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
       - https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021D0914
@@ -136,6 +147,7 @@ obligations:
       - https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/eu-us-data-transfers_en
       - https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62023TJ0553
       - https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62025CN0703
+      - https://www.edpb.europa.eu/documents/statement/statement-32026-on-use-of-other-model-clauses_en
     secondary:
       - https://datalenk.com/blog/latombe-v-commission-data-privacy-framework
   dpia:
@@ -166,6 +178,8 @@ checked:
   date: "2026-11-05"
   status: ai-checked
 history:
+  - date: "2026-12-29"
+    summary: Added Implementing Regulation (EU) 2026/2487 on AI regulatory sandboxes (in-force date worked out from Official Journal publication on 11 November 2026) and the pending European Product Act proposal COM(2026) 1184, which would amend the AI Act, and noted EDPB Statement 3/2026 on using Council of Europe and Ibero-American model clauses for onward transfers in the transfers field, shortening the adequacy and Latombe wording to fit. Checked against EUR-Lex and the EDPB statement; prompted by Law Watch issue #44. Opinion 38/2026 on GDPR Art. 10 was not read (the EDPB page returned a listing only), so that item remains open.
   - date: "2026-11-30"
     summary: Added two pending proposals of 11 November 2026, the Digital Fairness Act (COM(2026) 1100) and a directive amending ePrivacy Art. 13 (COM(2026) 1110), and noted them in the marketing field. Law Watch's Cellar query listed COM(2026) 1110 as proposing to amend the ePrivacy Directive. Checked against both proposals' texts on publications.europa.eu; prompted by Law Watch issue #44.
   - date: "2026-11-05"
