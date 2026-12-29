@@ -78,7 +78,7 @@ regulators:
     url: https://oag.ca.gov/privacy/ccpa
 obligations:
   scope:
-    summary: The CCPA covers for-profit businesses doing business in California that collect residents' personal data and meet one test, revenue over $26,625,000 a year (2025 figure), buying, selling or sharing data on 100,000 or more consumers or households a year, or half their revenue from selling or sharing it. It covers employee, applicant and B2B data. HIPAA, GLBA and FCRA data are largely exempt; non-profits generally aren't covered. Apps keeping users' medical information, mental or reproductive health digital services and, from 2027, health chatbots fall under the medical privacy law (CMIA).
+    summary: The CCPA covers for-profit businesses doing business in California that collect residents' personal data and meet one test, revenue over $28,488,750 a year (2027 figure), buying, selling or sharing data on 100,000 or more consumers or households a year, or half their revenue from selling or sharing it. It covers employee, applicant and B2B data. HIPAA, GLBA and FCRA data are largely exempt; non-profits generally aren't covered. Apps keeping users' medical information, mental or reproductive health digital services and, from 2027, health chatbots fall under the medical privacy law (CMIA).
     source:
       - https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf
       - https://cppa.ca.gov/regulations/cpi_adjustment.html
@@ -180,15 +180,18 @@ obligations:
       - https://cppa.ca.gov/meetings/materials/20261105_06_05_leg_update.pdf
       - https://cppa.ca.gov/meetings/materials/20260806_07_12_1791b7.pdf
   penalties:
-    summary: CalPrivacy (administrative fines) and the Attorney General (civil suits) enforce the CCPA, up to $2,663 per violation or $7,988 if intentional or involving known under-16s (2025 adjusted figures). There's no right to cure, though CalPrivacy may allow time to cure. The only private right of action is for breaches caused by unreasonable security, at $107 to $799 per consumer per incident or actual damages, after 30 days' notice to cure for statutory damages.
+    summary: CalPrivacy (administrative fines) and the Attorney General (civil suits) enforce the CCPA, up to $2,849 per violation or $8,547 if intentional or involving known under-16s (figures adjusted from 1 January 2027; $2,663 and $7,988 in 2025 and 2026). There's no right to cure, though CalPrivacy may allow time to cure. The only private right of action is for breaches caused by unreasonable security, at $114 to $855 per consumer per incident from 2027 ($107 to $799 before) or actual damages, after 30 days' notice to cure for statutory damages.
     source:
       - https://cppa.ca.gov/regulations/cpi_adjustment.html
+      - https://privacy.ca.gov/2026/12/california-privacy-protection-agency-announces-2027-increases-for-ccpa-fines-and-penalties/
       - https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf
       - https://oag.ca.gov/privacy/ccpa
 checked:
   date: "2026-11-05"
   status: ai-checked
 history:
+  - date: "2026-12-28"
+    summary: "CalPrivacy's every-other-year inflation adjustment, posted 8 December 2026, applies from 1 January 2027, so scope now gives the new revenue threshold ($28,488,750) and penalties the new fine caps ($2,849, or $8,547 if intentional or involving known under-16s) and breach damages range ($114 to $855). Source: https://cppa.ca.gov/regulations/cpi_adjustment.html and https://privacy.ca.gov/2026/12/california-privacy-protection-agency-announces-2027-increases-for-ccpa-fines-and-penalties/. Prompted by Law Watch issue #48."
   - date: "2026-12-07"
     summary: CalPrivacy set the 2027 data broker registration fee at $9,500 (DROP access fees scaled up to match), in force from 1 January 2027, so registration_or_fees now gives it. The CCPA regulations note now says formal rulemaking on opt-out preference signal rules began on 4 December 2026, replacing the note about the board meeting.
   - date: "2026-11-05"
