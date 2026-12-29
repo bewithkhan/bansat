@@ -10,7 +10,7 @@ laws:
     official_url: https://www.irishstatutebook.ie/eli/2018/act/7/enacted/en/html
     status: in-force
     in_force_from: "2018-05-25"
-    notes: Gives further effect to the GDPR and sets up the Data Protection Commission. Section 30, an offence for profiling or marketing to children, has never been commenced. The Law Reform Commission publishes an up-to-date consolidated text.
+    notes: Gives further effect to the GDPR and sets up the Data Protection Commission. Section 30, an offence for profiling or marketing to children, has never been commenced. Section 60, on restricting GDPR rights and obligations, was amended with effect from 20 November 2026 (S.I. No. 592 of 2026) to add preventing harm from domestic, sexual or gender-based violence as a ground. The Law Reform Commission publishes an up-to-date consolidated text.
   - name: ePrivacy Regulations 2011
     citation: S.I. No. 336 of 2011, European Communities (Electronic Communications Networks and Services) (Privacy and Electronic Communications) Regulations 2011
     official_url: https://www.irishstatutebook.ie/eli/2011/si/336/made/en/print
@@ -30,10 +30,11 @@ regulators:
     url: https://aioffice.gov.ie
 obligations:
   scope:
-    summary: The GDPR applies directly. The Data Protection Act 2018 sets up the Data Protection Commission (DPC) and adds national rules to the GDPR in Part 3. Part 5 covers processing for law enforcement. For cross-border processing, the DPC is the lead authority for organisations whose main EU establishment is in Ireland.
+    summary: The GDPR applies directly. The Data Protection Act 2018 sets up the Data Protection Commission (DPC) and adds national rules to the GDPR in Part 3. Part 5 covers processing for law enforcement. For cross-border processing, the DPC is the lead authority for organisations whose main EU establishment is in Ireland. Since 20 November 2026, section 60 also allows GDPR rights and obligations to be restricted where necessary and proportionate to prevent harm to a person from domestic, sexual or gender-based violence, or further harm to a victim.
     source:
       - https://www.irishstatutebook.ie/eli/2018/act/7/enacted/en/html
       - https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+      - https://www.irishstatutebook.ie/2026/en/si/0592.html
   lawful_bases:
     summary: The GDPR's six lawful bases apply. Ireland adds that processing is lawful where necessary and proportionate for a function given by law or the Constitution (s.38). Using data for a new purpose is also lawful where needed for security, crime prevention or legal claims (s.41). Special category data can be processed on national grounds such as employment, legal claims, insurance and health (ss.45 to 54), with suitable and specific safeguards (s.36).
     source:
@@ -124,6 +125,8 @@ checked:
   date: "2026-11-05"
   status: ai-checked
 history:
+  - date: "2026-12-29"
+    summary: Noted the amendment of Data Protection Act 2018 s. 60 by S.I. No. 592 of 2026, effective 20 November 2026, adding prevention of harm from domestic, sexual or gender-based violence as a ground for restricting GDPR rights and obligations. Checked against the Irish Statute Book amendments table and the S.I. itself; prompted by Law Watch issue #45. Section 30 remains uncommenced.
   - date: "2026-11-05"
     summary: First entry. Checked against official sources with AI assistance, then corrected after an independent AI-assisted review.
 watch:
