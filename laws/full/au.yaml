@@ -52,11 +52,11 @@ laws:
     status: in-force
     in_force_from: "2025-03-04"
     notes: Part 1 started on 4 March 2025, and the security standard (Part 2 and Schedule 1) on 4 March 2026 (s.2). Consumer smart devices other than computers, tablets, phones, therapeutic goods and road vehicles must have unique or user-set passwords, and their makers must publish how to report security issues and a defined support period for security updates. Suppliers must provide a statement of compliance.
-  - name: Children's Online Privacy Code
-    citation: APP code to be made by the Information Commissioner under s.26GC of the Privacy Act 1988
-    official_url: https://www.oaic.gov.au/privacy/privacy-registers/privacy-codes/childrens-online-privacy-code
-    status: draft
-    notes: The OAIC consulted on an exposure draft from March to June 2026 and says the final code must be registered by 10 December 2026. It will bind social media, messaging, gaming and other online services likely to be accessed by children. Not yet in force.
+  - name: Privacy (Children's Online Privacy) Code 2026
+    citation: F2026L01709, APP code made under s.26GC of the Privacy Act 1988
+    official_url: https://www.legislation.gov.au/F2026L01709
+    status: enacted
+    notes: Registered on 10 December 2026 and commencing in December 2027, 12 months after registration. It will bind APP entities providing social media, relevant electronic or designated internet services likely to be accessed by children or primarily concerned with children's activities (health services excepted), with high-privacy defaults, best-interests limits, consent, transparency, access, correction and destruction, monitoring notices, complaints, privacy impact assessments and staff training duties.
   - name: Privacy Amendment (Personal Data Protection) Bill 2026
     citation: Exposure draft, Attorney-General's Department
     official_url: https://consultations.ag.gov.au/rights-and-protections/privacy-reform/
@@ -79,22 +79,25 @@ obligations:
     source:
       - https://www.legislation.gov.au/C2004A03712/2026-06-04/2026-06-04/text/original/pdf
   consent_age:
-    summary: The Privacy Act sets no age for consent. It defines a child as anyone under 18 (s.6), and the Children's Online Privacy Code, still a draft, will set how the APPs apply to children online. Separately, from 10 December 2025, age-restricted social media platforms must take reasonable steps to stop Australian children under 16 from having accounts (Online Safety Act s.63D); s.63C and the 2025 Rules decide which services are covered.
+    summary: The Privacy Act sets no general age for consent and defines a child as under 18 (s.6). From commencement in December 2027, the registered Children's Online Privacy Code provides that children under 15 generally cannot consent to collection, use or disclosure of their personal information on covered online services, so a person with parental responsibility must consent instead. Separately, since 10 December 2025 age-restricted social media platforms must take reasonable steps to stop Australian under-16s having accounts (Online Safety Act s.63D).
     source:
       - https://www.legislation.gov.au/C2004A03712/2026-06-04/2026-06-04/text/original/pdf
       - https://www.legislation.gov.au/C2021A00076/2026-09-12/2026-09-12/text/original/pdf
       - https://www.legislation.gov.au/F2025L00889/2026-03-26/2026-03-26/text/original/pdf
+      - https://www.legislation.gov.au/F2026L01709
   children:
-    summary: Since 10 December 2025, age-restricted social media platforms must take reasonable steps to keep under-16s off (Online Safety Act Part 4A). The 2025 Rules exclude messaging, gaming, education, health and some other services, and since 26 March 2026 cover only services with a recommender or account-only feature. Platforms can't insist on government ID without an alternative, and must destroy age-check data after use. eSafety's age-restricted material codes apply to hosting, internet carriage and search from 27 December 2025, and to app stores, social media and others from 9 March 2026.
+    summary: Since 10 December 2025, age-restricted social media platforms must take reasonable steps to keep under-16s off (Online Safety Act Part 4A); the 2025 Rules exclude messaging, gaming, education and health services. Platforms can't insist on government ID without an alternative and must destroy age-check data after use. eSafety's age-restricted material codes apply from 27 December 2025 and 9 March 2026. The Children's Online Privacy Code (registered 10 December 2026, from December 2027) will require strictly-necessary defaults on covered services.
     source:
       - https://www.legislation.gov.au/C2021A00076/2026-09-12/2026-09-12/text/original/pdf
       - https://www.legislation.gov.au/F2025N00628/asmade/2025-07-29/text/original/pdf
       - https://www.legislation.gov.au/F2025L00889/2026-03-26/2026-03-26/text/original/pdf
       - https://www.esafety.gov.au/industry/codes
+      - https://www.legislation.gov.au/F2026L01709
   cookies:
     summary: There is no cookie-specific law. The APPs apply when cookies, pixels or similar tools collect personal information, which can include IP addresses or hashed emails a platform can match to someone. OAIC guidance on tracking pixels says to collect the minimum needed (APP 3), get consent, generally opt-in, before sensitive information is collected or shared, explain the tracking in privacy policies and notices (APPs 1 and 5) and give a simple opt-out from targeted ads (APP 7).
     source:
       - https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/organisations/tracking-pixels-and-privacy-obligations
+      - https://www.legislation.gov.au/F2026L01709
       - https://www.legislation.gov.au/C2004A03712/2026-06-04/2026-06-04/text/original/pdf
   marketing:
     summary: Commercial emails, texts and other electronic messages with an Australian link need the recipient's consent, express or inferred, accurate sender details and a working unsubscribe; an unsubscribe takes effect within 5 business days (Spam Act 2003, ss.16-18 and Sch. 2). Don't make telemarketing calls to numbers on the Do Not Call Register without consent. Direct marketing with personal information must follow APP 7, including a simple opt-out. From 1 July 2026, texts sent under a business name need that sender ID registered with ACMA.
@@ -127,12 +130,13 @@ obligations:
       - https://www.legislation.gov.au/C2004A03712/2026-06-04/2026-06-04/text/original/pdf
       - https://www.legislation.gov.au/F2025L01377/asmade/2025-11-13/text/original/pdf
   dpia:
-    summary: Not mandatory for private organisations, but the OAIC recommends a privacy impact assessment for projects that handle personal information, including tracking pixels, as a way to meet APP 1.2. Australian Government agencies must do one for every high privacy risk project under the Privacy (Australian Government Agencies – Governance) APP Code 2017, and the OAIC can direct an agency to provide one.
+    summary: Not mandatory for private organisations, but the OAIC recommends a privacy impact assessment for projects that handle personal information, including tracking pixels, as a way to meet APP 1.2. Australian Government agencies must do one for every high privacy risk project under the Privacy (Australian Government Agencies – Governance) APP Code 2017, and the OAIC can direct an agency to provide one. From December 2027 the Children's Online Privacy Code will generally require covered entities to conduct privacy impact assessments in specified circumstances and keep a register.
     source:
       - https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/privacy-impact-assessments/guide-to-undertaking-privacy-impact-assessments
       - https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/organisations/tracking-pixels-and-privacy-obligations
+      - https://www.legislation.gov.au/F2026L01709
   automated_decisions_ai:
-    summary: From 10 December 2026, privacy policies must list the kinds of personal information used, and the kinds of decisions made, by computer programs that make, or do things substantially and directly related to making, decisions that could significantly affect people's rights or interests (APPs 1.7-1.9). Breaches can lead to infringement notices. Until then no specific rule applies. There is no AI-specific law; the National AI Plan relies on existing laws and a new AI Safety Institute.
+    summary: Since 10 December 2026, privacy policies must list the kinds of personal information used, and the kinds of decisions made, by computer programs that make, or do things substantially and directly related to making, decisions that could significantly affect people's rights or interests (APPs 1.7-1.9). Breaches can lead to infringement notices. There is no general AI-specific law; the National AI Plan relies on existing laws and a new AI Safety Institute.
     source:
       - https://www.legislation.gov.au/C2024A00128/asmade/2024-12-10/text/original/pdf
       - https://www.industry.gov.au/publications/national-ai-plan/keep-australians-safe
@@ -148,5 +152,7 @@ checked:
   date: "2026-11-05"
   status: ai-checked
 history:
+  - date: "2026-12-31"
+    summary: "Children's Online Privacy Code registered 10 December 2026 (F2026L01709), commencing December 2027: laws item now enacted, consent_age and children updated (under-15s generally cannot consent on covered services from commencement), dpia notes its PIA duties. Automated decisions: APPs 1.7-1.9 privacy-policy duties in force since 10 December 2026. Sources: legislation.gov.au and oaic.gov.au, opened 31 December 2026 in the freshness recheck; checked.date unchanged as the Privacy Act compilation was not re-read in full."
   - date: "2026-11-05"
     summary: First entry. Checked against official sources with AI assistance, then corrected after an independent AI-assisted review.
