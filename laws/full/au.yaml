@@ -97,7 +97,6 @@ obligations:
     summary: There is no cookie-specific law. The APPs apply when cookies, pixels or similar tools collect personal information, which can include IP addresses or hashed emails a platform can match to someone. OAIC guidance on tracking pixels says to collect the minimum needed (APP 3), get consent, generally opt-in, before sensitive information is collected or shared, explain the tracking in privacy policies and notices (APPs 1 and 5) and give a simple opt-out from targeted ads (APP 7).
     source:
       - https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/organisations/tracking-pixels-and-privacy-obligations
-      - https://www.legislation.gov.au/F2026L01709
       - https://www.legislation.gov.au/C2004A03712/2026-06-04/2026-06-04/text/original/pdf
   marketing:
     summary: Commercial emails, texts and other electronic messages with an Australian link need the recipient's consent, express or inferred, accurate sender details and a working unsubscribe; an unsubscribe takes effect within 5 business days (Spam Act 2003, ss.16-18 and Sch. 2). Don't make telemarketing calls to numbers on the Do Not Call Register without consent. Direct marketing with personal information must follow APP 7, including a simple opt-out. From 1 July 2026, texts sent under a business name need that sender ID registered with ACMA.
